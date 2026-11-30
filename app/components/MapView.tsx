@@ -6,6 +6,7 @@ import {
   Map as MLMap,
   NavigationControl,
   Popup,
+  setWorkerUrl,
   type FilterSpecification,
   type GeoJSONSource,
   type MapMouseEvent,
@@ -71,6 +72,12 @@ export function MapView({
   // --- init map once ---
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
+    // Turbopack can't statically resolve maplibre-gl's runtime Blob-based
+    // worker loader, which otherwise fails silently with "Worker failed to
+    // load" and leaves every GeoJSON-driven layer invisible (the raster
+    // basemap still renders since it needs no worker). Point it at the
+    // pre-built worker bundle copied into public/ instead.
+    setWorkerUrl("/maplibre-gl-worker.mjs");
     const map = new MLMap({
       container: containerRef.current,
       style: osmRasterStyle,

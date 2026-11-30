@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Vendored, machine-copied bundle (see scripts/copy-maplibre-worker.mjs) -- not source.
+    "public/maplibre-gl-worker.mjs",
   ]),
 ]);
 
