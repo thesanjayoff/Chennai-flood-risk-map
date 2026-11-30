@@ -218,8 +218,29 @@ def run_pipeline(out_dirs: list[Path] | None = None) -> dict:
         ensure_dirs(target)
         for filename, payload in outputs.items():
             (target / filename).write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        _write_geopackage(target, outputs)
 
     return outputs
+
+
+def _write_geopackage(target: Path, outputs: dict) -> None:
+    """Also write cells and wards as a single GeoPackage, for the
+    spec-required "GeoPackage and GeoJSON" data download. Geopandas reads
+    straight from the GeoJSON FeatureCollections already built above, so
+    there is exactly one source of truth for the geometry/attributes.
+    """
+    import geopandas as gpd
+
+    gpkg_path = target / "neer_nokku.gpkg"
+    if gpkg_path.exists():
+        gpkg_path.unlink()
+    for layer, key in (("cells", "cells.geojson"), ("wards", "wards.geojson"), ("flood_events", "flood_events.geojson")):
+        flat_features = [
+            {**feat, "properties": {k: (json.dumps(v, ensure_ascii=False) if isinstance(v, (list, dict)) else v)
+                                     for k, v in feat["properties"].items()}}
+            for feat in outputs[key]["features"]
+        ]
+        gpd.GeoDataFrame.from_features(flat_features, crs="EPSG:4326").to_file(gpkg_path, layer=layer, driver="GPKG")
 
 
 def _to_geojson_geom(shapely_geom) -> str:
