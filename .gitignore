@@ -1,0 +1,32 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+app/public/sw.js
+app/public/workbox-*.js
+app/public/fallback-*.js
+*.tsbuildinfo
+.env*.local
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+pipeline/.pytest_cache/
+*.egg-info/
+
+# Raw downloaded geospatial data (large, re-downloadable, licensed)
+data/raw/
+data/work/
+*.tif
+*.tiff
+!data/seed/**/*.tif
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
+# Vercel
+.vercel/

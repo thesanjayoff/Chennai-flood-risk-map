@@ -1,0 +1,238 @@
+{
+  "ml_evaluation": {
+    "spatial_block_cv": {
+      "2015-demo": {
+        "logistic_regression": {
+          "auc": 0.6629627081326545,
+          "pr_auc": 0.7879102840916178,
+          "brier": 0.22723825635078712,
+          "top10_capture": 0.10872781065088757,
+          "top20_capture": 0.22115384615384615,
+          "top30_capture": 0.33505917159763315,
+          "n_splits_used": 4,
+          "n_cells": 1911,
+          "n_positive": 1352
+        },
+        "random_forest": {
+          "auc": 0.6709453165521695,
+          "pr_auc": 0.8022928807905094,
+          "brier": 0.184261253316711,
+          "top10_capture": 0.11612426035502958,
+          "top20_capture": 0.23002958579881658,
+          "top30_capture": 0.3431952662721893,
+          "n_splits_used": 4,
+          "n_cells": 1911,
+          "n_positive": 1352
+        }
+      },
+      "2021-demo": {
+        "logistic_regression": {
+          "auc": 0.9416189312995159,
+          "pr_auc": 0.7758949310516821,
+          "brier": 0.09601026711240439,
+          "top10_capture": 0.32196162046908317,
+          "top20_capture": 0.6460554371002132,
+          "top30_capture": 0.8678038379530917,
+          "n_splits_used": 4,
+          "n_cells": 1911,
+          "n_positive": 469
+        },
+        "random_forest": {
+          "auc": 0.9370070590183617,
+          "pr_auc": 0.7261358309149979,
+          "brier": 0.09754023099712836,
+          "top10_capture": 0.31556503198294245,
+          "top20_capture": 0.6119402985074627,
+          "top30_capture": 0.8699360341151386,
+          "n_splits_used": 4,
+          "n_cells": 1911,
+          "n_positive": 469
+        }
+      },
+      "2023-demo": {
+        "logistic_regression": {
+          "auc": 0.9903449881640731,
+          "pr_auc": 0.8200885228329335,
+          "brier": 0.02077322820160416,
+          "top10_capture": 0.9931506849315068,
+          "top20_capture": 1.0,
+          "top30_capture": 1.0,
+          "n_splits_used": 4,
+          "n_cells": 1911,
+          "n_positive": 146
+        },
+        "random_forest": {
+          "auc": 0.9896037874966044,
+          "pr_auc": 0.9007782040723283,
+          "brier": 0.01688670658831934,
+          "top10_capture": 0.9931506849315068,
+          "top20_capture": 0.9931506849315068,
+          "top30_capture": 0.9931506849315068,
+          "n_splits_used": 4,
+          "n_cells": 1911,
+          "n_positive": 146
+        }
+      }
+    },
+    "event_holdout": {
+      "train_events": [
+        "2015-demo",
+        "2021-demo"
+      ],
+      "test_event": "2023-demo",
+      "logistic_regression": {
+        "auc": 0.9868718227327409,
+        "pr_auc": 0.8735521250264445,
+        "brier": 0.25776801345409417,
+        "top10_capture": 0.8767123287671232,
+        "top20_capture": 1.0,
+        "top30_capture": 1.0,
+        "train_events": [
+          "2015-demo",
+          "2021-demo"
+        ],
+        "test_event": "2023-demo",
+        "feature_importance": {
+          "rel_elev": 0.1015,
+          "hand": 0.882,
+          "twi": 0.287,
+          "flow_acc_log": 0.3327,
+          "dist_water_m": 0.0001,
+          "imperviousness": 2.2626,
+          "slope_deg": 0.0826
+        },
+        "calibration_curve": {
+          "mean_predicted": [
+            0.1629,
+            0.3588,
+            0.496,
+            0.6553,
+            0.8842
+          ],
+          "fraction_positive": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.3822
+          ]
+        }
+      },
+      "random_forest": {
+        "auc": 0.9228530404749894,
+        "pr_auc": 0.4821997124006109,
+        "brier": 0.261061674346214,
+        "top10_capture": 0.5273972602739726,
+        "top20_capture": 0.8082191780821918,
+        "top30_capture": 0.9794520547945206,
+        "train_events": [
+          "2015-demo",
+          "2021-demo"
+        ],
+        "test_event": "2023-demo",
+        "feature_importance": {
+          "rel_elev": 0.0794,
+          "hand": 0.4098,
+          "twi": 0.0518,
+          "flow_acc_log": 0.036,
+          "dist_water_m": 0.1757,
+          "imperviousness": 0.1368,
+          "slope_deg": 0.1105
+        },
+        "calibration_curve": {
+          "mean_predicted": [
+            0.216,
+            0.4184,
+            0.4484,
+            0.6159,
+            0.8524
+          ],
+          "fraction_positive": [
+            0.0,
+            0.0,
+            0.0,
+            0.0733,
+            0.3089
+          ]
+        }
+      }
+    },
+    "baseline_comparison": {
+      "elevation_only": {
+        "auc": 0.7986844658310374,
+        "pr_auc": 0.6017178792765877,
+        "brier": 0.24213345545097997,
+        "top10_capture": 0.5958904109589042,
+        "top20_capture": 0.684931506849315,
+        "top30_capture": 0.7465753424657534
+      },
+      "twi_only": {
+        "auc": 0.5422212736233458,
+        "pr_auc": 0.15261684936874886,
+        "brier": 0.24573680367669676,
+        "top10_capture": 0.2602739726027397,
+        "top20_capture": 0.3835616438356164,
+        "top30_capture": 0.4383561643835616
+      },
+      "hand_only": {
+        "auc": 0.9929527727113974,
+        "pr_auc": 0.8747020884753395,
+        "brier": 0.2914934346151221,
+        "top10_capture": 0.9931506849315068,
+        "top20_capture": 1.0,
+        "top30_capture": 1.0
+      },
+      "published_multi_criteria_index": {
+        "auc": 0.8018122550351198,
+        "pr_auc": 0.4432735175181945,
+        "brier": 0.24894182384128574,
+        "top10_capture": 0.4863013698630137,
+        "top20_capture": 0.6575342465753424,
+        "top30_capture": 0.7191780821917808
+      },
+      "expert_ahp_index": {
+        "auc": 0.8874655593930691,
+        "pr_auc": 0.6094639605517007,
+        "brier": 0.23841288917811468,
+        "top10_capture": 0.6164383561643836,
+        "top20_capture": 0.7602739726027398,
+        "top30_capture": 0.8287671232876712
+      }
+    }
+  },
+  "dem_comparison": {
+    "vertical_error_by_dem": {
+      "glo30_like": {
+        "n_points": 40,
+        "mean_error_m": 0.015,
+        "rmse_m": 1.699,
+        "mae_m": 1.32
+      },
+      "fabdem_like": {
+        "n_points": 40,
+        "mean_error_m": 0.291,
+        "rmse_m": 0.981,
+        "mae_m": 0.835
+      },
+      "nasadem_like": {
+        "n_points": 40,
+        "mean_error_m": -0.827,
+        "rmse_m": 2.2,
+        "mae_m": 1.809
+      }
+    },
+    "selected_dem": "fabdem_like",
+    "selection_reason": "lowest RMSE against 40 reference points",
+    "impact_of_dem_choice": {
+      "glo30_like": {
+        "rank_correlation_vs_best": 0.233,
+        "pct_cells_changing_band": 0.7614
+      },
+      "nasadem_like": {
+        "rank_correlation_vs_best": 0.1924,
+        "pct_cells_changing_band": 0.7682
+      }
+    }
+  },
+  "notes": "All figures here are computed on this build's synthetic seed data (data/sources.json marks every layer demo_synthetic vs fetchable_live). They demonstrate the evaluation METHOD end-to-end -- event-based holdout, spatial block CV, DEM-choice sensitivity -- not real-world Chennai flood-prediction performance. Re-run against real DEM/SAR/rainfall data before citing these numbers as results."
+}

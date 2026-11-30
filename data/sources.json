@@ -1,0 +1,141 @@
+{
+  "_comment": "Registry of every data layer Neer Nokku uses or could use: source, licence, date, and status in THIS build. status=demo_synthetic means the shipped seed data is a synthetic stand-in, not the real dataset. Fill in status=fetched with a real date once you run the matching fetch_*.py script against the real source.",
+  "layers": [
+    {
+      "id": "dem_glo30",
+      "name": "Copernicus GLO-30 DEM",
+      "source_url": "https://portal.opentopography.org/raster?opentopoID=OTSDEM.032021.4326.3",
+      "licence": "Copernicus GLO-30 licence (free, attribution required, no redistribution of raw tiles without attribution)",
+      "status": "demo_synthetic",
+      "notes": "Global ~30 m DEM. Vertical error in built-up areas typically 1-2 m; must be benchmarked against local reference points before use (see dem_compare.py)."
+    },
+    {
+      "id": "dem_fabdem",
+      "name": "FABDEM (Forest And Buildings removed Copernicus DEM)",
+      "source_url": "https://data.bris.ac.uk/data/dataset/s5hqmjcdj8yo2ibzi9b4ew3sn",
+      "licence": "CC BY-NC-SA 4.0 (non-commercial)",
+      "status": "demo_synthetic",
+      "notes": "Removes building/forest bias from GLO-30. Non-commercial licence: fine for this awareness-only, non-commercial map; do not relicense derived DEM-only rasters commercially."
+    },
+    {
+      "id": "dem_deltadtm",
+      "name": "DeltaDTM",
+      "source_url": "https://doi.org/10.4121/21997565",
+      "licence": "CC BY 4.0",
+      "status": "demo_synthetic",
+      "notes": "Purpose-built for low-lying coastal/delta land; relevant for Chennai's coastal and marsh fringe (Pallikaranai, Ennore)."
+    },
+    {
+      "id": "dem_nasadem",
+      "name": "NASADEM",
+      "source_url": "https://lpdaac.usgs.gov/products/nasadem_hgtv001/",
+      "licence": "Public domain (NASA)",
+      "status": "demo_synthetic",
+      "notes": "Baseline comparison DEM."
+    },
+    {
+      "id": "osm_water_drainage",
+      "name": "OpenStreetMap rivers, canals, lakes, drains (Chennai)",
+      "source_url": "https://www.openstreetmap.org (via Overpass API, overpass-api.de)",
+      "licence": "ODbL 1.0 - attribution + share-alike on the database",
+      "status": "fetchable_live",
+      "notes": "fetch_osm_water.py pulls this live with no API key. OSM drain mapping is incomplete in many areas; treat absence of a mapped drain as unknown, not as evidence of no drain."
+    },
+    {
+      "id": "landcover_worldcover",
+      "name": "ESA WorldCover 10 m",
+      "source_url": "https://esa-worldcover.org/",
+      "licence": "CC BY 4.0",
+      "status": "demo_synthetic",
+      "notes": "Land cover classes incl. built-up, used for imperviousness proxy."
+    },
+    {
+      "id": "builtup_ghsl",
+      "name": "GHSL built-up fraction",
+      "source_url": "https://ghsl.jrc.ec.europa.eu/",
+      "licence": "CC BY 4.0",
+      "status": "demo_synthetic",
+      "notes": "Multi-temporal built-up fraction for the temporal/change view."
+    },
+    {
+      "id": "rainfall_imerg",
+      "name": "GPM IMERG precipitation",
+      "source_url": "https://gpm.nasa.gov/data/imerg",
+      "licence": "Public domain (NASA), Earthdata login required",
+      "status": "demo_synthetic",
+      "notes": "Event rainfall totals/intensities for historical floods."
+    },
+    {
+      "id": "rainfall_era5land",
+      "name": "ERA5-Land reanalysis",
+      "source_url": "https://cds.climate.copernicus.eu/",
+      "licence": "Copernicus licence (free, attribution required), CDS API key required",
+      "status": "demo_synthetic",
+      "notes": "Extreme-rainfall statistics and long-run rainfall-flood linkage."
+    },
+    {
+      "id": "rainfall_openmeteo",
+      "name": "Open-Meteo forecast API",
+      "source_url": "https://open-meteo.com/",
+      "licence": "CC BY 4.0, free for non-commercial use with attribution",
+      "status": "fetchable_live",
+      "notes": "Used live by the app's Rain Mode (current + forecast precipitation). Non-commercial notice shown in-app."
+    },
+    {
+      "id": "flood_sentinel1",
+      "name": "Sentinel-1 SAR flood extents (2015, 2021, 2023 events)",
+      "source_url": "https://asf.alaska.edu/ (Alaska Satellite Facility, Sentinel-1 SLC/GRD)",
+      "licence": "Copernicus open data licence",
+      "status": "demo_synthetic",
+      "notes": "SAR under-detects flooding in dense built-up areas (layover/foreshortening/shadow). Label bias is quantified in evaluation, not ignored."
+    },
+    {
+      "id": "flood_nrsc_bhuvan",
+      "name": "NRSC/ISRO Bhuvan rapid flood maps",
+      "source_url": "https://bhuvan.nrsc.gov.in/",
+      "licence": "Bhuvan terms of use - preliminary products, check redistribution terms before republishing",
+      "status": "demo_synthetic",
+      "notes": "Treated as preliminary evidence, never as ground truth."
+    },
+    {
+      "id": "flood_copernicus_ems",
+      "name": "Copernicus Emergency Management Service rapid mapping",
+      "source_url": "https://emergency.copernicus.eu/",
+      "licence": "Copernicus EMS licence (free, attribution required)",
+      "status": "demo_synthetic",
+      "notes": "Treated as preliminary evidence."
+    },
+    {
+      "id": "flood_jica_masterplan",
+      "name": "JICA Comprehensive Flood Control Master Plan for Chennai",
+      "source_url": "https://openjicareport.jica.go.jp/",
+      "licence": "JICA report - check terms before digitizing/redistributing hazard map figures",
+      "status": "demo_synthetic",
+      "notes": "Used only as an independent comparison check in evaluation, not redistributed as a layer."
+    },
+    {
+      "id": "ward_boundaries_gcc",
+      "name": "Greater Chennai Corporation ward boundaries (2022 delimitation, 200 divisions)",
+      "source_url": "https://data.opencity.in/dataset/gcc-ward-information/resource/chennai-gcc-ward-map---2022",
+      "licence": "UNVERIFIED - site returned 403 when checked automatically; confirm licence manually before use",
+      "status": "demo_synthetic",
+      "notes": "Shipped demo wards are schematic/synthetic polygons over a real Chennai bounding box, NOT the real GCC wards. See fetch_ward_boundaries.py for how to plug in the real file once you've confirmed its licence."
+    },
+    {
+      "id": "population_census",
+      "name": "Census-derived population/density (ward level)",
+      "source_url": "https://censusindia.gov.in/",
+      "licence": "Census of India open data terms",
+      "status": "demo_synthetic",
+      "notes": "Used for population-weighted roll-up and the equity/exposure view."
+    },
+    {
+      "id": "citizen_reports",
+      "name": "Citizen waterlogging reports",
+      "source_url": "User-supplied CSV/GeoJSON/Open311 import (e.g. a civic issue reporter project)",
+      "licence": "Collected under the app's own privacy notice; not redistributed with exact locations",
+      "status": "demo_synthetic",
+      "notes": "Treated as evidence and validation data, never as ground truth. Locations are generalized to the 100 m grid before anything public is shown."
+    }
+  ]
+}

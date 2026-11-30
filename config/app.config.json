@@ -1,0 +1,11 @@
+{
+  "appName": "Neer Nokku",
+  "appNameTamil": "நீர் நோக்கு",
+  "tagline": "Chennai flood susceptibility awareness map",
+  "taglineTamil": "சென்னை வெள்ள அபாய விழிப்புணர்வு வரைபடம்",
+  "cellSizeMeters": 100,
+  "city": "Chennai",
+  "country": "India",
+  "disclaimer": "This is a flood SUSCEPTIBILITY estimate for awareness only. It is not a flood forecast, not an official hazard map, and not a safety certificate.",
+  "repoDataVersion": "0.1.0-seed"
+}

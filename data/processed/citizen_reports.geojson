@@ -1,0 +1,761 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2064,
+          12.986
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0001",
+        "event_id": "2015-demo",
+        "public_lon": 80.2064,
+        "public_lat": 12.986,
+        "depth_category": "ankle",
+        "verification_status": "unverified",
+        "timestamp": "2015-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2119,
+          12.9878
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0002",
+        "event_id": "2015-demo",
+        "public_lon": 80.2119,
+        "public_lat": 12.9878,
+        "depth_category": "knee",
+        "verification_status": "community_confirmed",
+        "timestamp": "2015-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2183,
+          12.9996
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0003",
+        "event_id": "2015-demo",
+        "public_lon": 80.2183,
+        "public_lat": 12.9996,
+        "depth_category": "ankle",
+        "verification_status": "unverified",
+        "timestamp": "2015-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2257,
+          12.9924
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0004",
+        "event_id": "2015-demo",
+        "public_lon": 80.2257,
+        "public_lat": 12.9924,
+        "depth_category": "ankle",
+        "verification_status": "unverified",
+        "timestamp": "2015-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2478,
+          13.0186
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0005",
+        "event_id": "2015-demo",
+        "public_lon": 80.2478,
+        "public_lat": 13.0186,
+        "depth_category": "knee",
+        "verification_status": "unverified",
+        "timestamp": "2015-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2487,
+          13.0042
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0006",
+        "event_id": "2015-demo",
+        "public_lon": 80.2487,
+        "public_lat": 13.0042,
+        "depth_category": "ankle",
+        "verification_status": "community_confirmed",
+        "timestamp": "2015-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2165,
+          13.0005
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0007",
+        "event_id": "2015-demo",
+        "public_lon": 80.2165,
+        "public_lat": 13.0005,
+        "depth_category": "knee",
+        "verification_status": "community_confirmed",
+        "timestamp": "2015-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2146,
+          13.0059
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0008",
+        "event_id": "2015-demo",
+        "public_lon": 80.2146,
+        "public_lat": 13.0059,
+        "depth_category": "ankle",
+        "verification_status": "verified",
+        "timestamp": "2015-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2432,
+          12.9942
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0009",
+        "event_id": "2015-demo",
+        "public_lon": 80.2432,
+        "public_lat": 12.9942,
+        "depth_category": "waist",
+        "verification_status": "verified",
+        "timestamp": "2015-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2413,
+          13.0096
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0010",
+        "event_id": "2015-demo",
+        "public_lon": 80.2413,
+        "public_lat": 13.0096,
+        "depth_category": "waist",
+        "verification_status": "verified",
+        "timestamp": "2015-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2487,
+          13.006
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0011",
+        "event_id": "2015-demo",
+        "public_lon": 80.2487,
+        "public_lat": 13.006,
+        "depth_category": "ankle",
+        "verification_status": "community_confirmed",
+        "timestamp": "2015-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2091,
+          12.9932
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0012",
+        "event_id": "2015-demo",
+        "public_lon": 80.2091,
+        "public_lat": 12.9932,
+        "depth_category": "knee",
+        "verification_status": "verified",
+        "timestamp": "2015-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.222,
+          12.9914
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0013",
+        "event_id": "2021-demo",
+        "public_lon": 80.222,
+        "public_lat": 12.9914,
+        "depth_category": "waist",
+        "verification_status": "community_confirmed",
+        "timestamp": "2021-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2202,
+          12.996
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0014",
+        "event_id": "2021-demo",
+        "public_lon": 80.2202,
+        "public_lat": 12.996,
+        "depth_category": "knee",
+        "verification_status": "unverified",
+        "timestamp": "2021-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2257,
+          13.0077
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0015",
+        "event_id": "2021-demo",
+        "public_lon": 80.2257,
+        "public_lat": 13.0077,
+        "depth_category": "ankle",
+        "verification_status": "unverified",
+        "timestamp": "2021-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.223,
+          12.9905
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0016",
+        "event_id": "2021-demo",
+        "public_lon": 80.223,
+        "public_lat": 12.9905,
+        "depth_category": "ankle",
+        "verification_status": "unverified",
+        "timestamp": "2021-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2285,
+          13.0014
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0017",
+        "event_id": "2021-demo",
+        "public_lon": 80.2285,
+        "public_lat": 13.0014,
+        "depth_category": "knee",
+        "verification_status": "community_confirmed",
+        "timestamp": "2021-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2211,
+          13.0113
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0018",
+        "event_id": "2021-demo",
+        "public_lon": 80.2211,
+        "public_lat": 13.0113,
+        "depth_category": "waist",
+        "verification_status": "unverified",
+        "timestamp": "2021-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2247,
+          13.0095
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0019",
+        "event_id": "2021-demo",
+        "public_lon": 80.2247,
+        "public_lat": 13.0095,
+        "depth_category": "ankle",
+        "verification_status": "unverified",
+        "timestamp": "2021-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2321,
+          13.0132
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0020",
+        "event_id": "2021-demo",
+        "public_lon": 80.2321,
+        "public_lat": 13.0132,
+        "depth_category": "knee",
+        "verification_status": "community_confirmed",
+        "timestamp": "2021-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2285,
+          13.0041
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0021",
+        "event_id": "2021-demo",
+        "public_lon": 80.2285,
+        "public_lat": 13.0041,
+        "depth_category": "ankle",
+        "verification_status": "unverified",
+        "timestamp": "2021-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2266,
+          12.9969
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0022",
+        "event_id": "2021-demo",
+        "public_lon": 80.2266,
+        "public_lat": 12.9969,
+        "depth_category": "ankle",
+        "verification_status": "unverified",
+        "timestamp": "2021-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2349,
+          13.0068
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0023",
+        "event_id": "2021-demo",
+        "public_lon": 80.2349,
+        "public_lat": 13.0068,
+        "depth_category": "knee",
+        "verification_status": "community_confirmed",
+        "timestamp": "2021-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2257,
+          12.996
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0024",
+        "event_id": "2021-demo",
+        "public_lon": 80.2257,
+        "public_lat": 12.996,
+        "depth_category": "ankle",
+        "verification_status": "community_confirmed",
+        "timestamp": "2021-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2377,
+          13.0041
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0025",
+        "event_id": "2023-demo",
+        "public_lon": 80.2377,
+        "public_lat": 13.0041,
+        "depth_category": "knee",
+        "verification_status": "community_confirmed",
+        "timestamp": "2023-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2201,
+          13.0104
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0026",
+        "event_id": "2023-demo",
+        "public_lon": 80.2201,
+        "public_lat": 13.0104,
+        "depth_category": "knee",
+        "verification_status": "community_confirmed",
+        "timestamp": "2023-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2174,
+          13.0095
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0027",
+        "event_id": "2023-demo",
+        "public_lon": 80.2174,
+        "public_lat": 13.0095,
+        "depth_category": "knee",
+        "verification_status": "unverified",
+        "timestamp": "2023-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2248,
+          13.0068
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0028",
+        "event_id": "2023-demo",
+        "public_lon": 80.2248,
+        "public_lat": 13.0068,
+        "depth_category": "knee",
+        "verification_status": "unverified",
+        "timestamp": "2023-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2358,
+          13.0123
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0029",
+        "event_id": "2023-demo",
+        "public_lon": 80.2358,
+        "public_lat": 13.0123,
+        "depth_category": "knee",
+        "verification_status": "community_confirmed",
+        "timestamp": "2023-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2331,
+          13.0023
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0030",
+        "event_id": "2023-demo",
+        "public_lon": 80.2331,
+        "public_lat": 13.0023,
+        "depth_category": "ankle",
+        "verification_status": "unverified",
+        "timestamp": "2023-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2257,
+          13.0104
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0031",
+        "event_id": "2023-demo",
+        "public_lon": 80.2257,
+        "public_lat": 13.0104,
+        "depth_category": "ankle",
+        "verification_status": "community_confirmed",
+        "timestamp": "2023-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.221,
+          13.0131
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0032",
+        "event_id": "2023-demo",
+        "public_lon": 80.221,
+        "public_lat": 13.0131,
+        "depth_category": "knee",
+        "verification_status": "verified",
+        "timestamp": "2023-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2238,
+          13.0104
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0033",
+        "event_id": "2023-demo",
+        "public_lon": 80.2238,
+        "public_lat": 13.0104,
+        "depth_category": "knee",
+        "verification_status": "verified",
+        "timestamp": "2023-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.223,
+          12.9914
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0034",
+        "event_id": "2023-demo",
+        "public_lon": 80.223,
+        "public_lat": 12.9914,
+        "depth_category": "knee",
+        "verification_status": "unverified",
+        "timestamp": "2023-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2211,
+          13.0095
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0035",
+        "event_id": "2023-demo",
+        "public_lon": 80.2211,
+        "public_lat": 13.0095,
+        "depth_category": "ankle",
+        "verification_status": "verified",
+        "timestamp": "2023-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2367,
+          13.0078
+        ]
+      },
+      "properties": {
+        "report_id": "RPT-0036",
+        "event_id": "2023-demo",
+        "public_lon": 80.2367,
+        "public_lat": 13.0078,
+        "depth_category": "ankle",
+        "verification_status": "unverified",
+        "timestamp": "2023-11-15T10:00:00+05:30",
+        "photo_redacted": true,
+        "synthetic_demo": true
+      }
+    }
+  ]
+}
