@@ -18,6 +18,7 @@ pipeline/.pytest_cache/
 # Raw downloaded geospatial data (large, re-downloadable, licensed)
 data/raw/
 data/work/
+data/citizen_reports_inbox.json
 *.tif
 *.tiff
 !data/seed/**/*.tif

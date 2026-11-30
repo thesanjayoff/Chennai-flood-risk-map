@@ -1,0 +1,165 @@
+{
+  "nav": {
+    "map": "Map",
+    "compare": "Compare wards",
+    "rain": "Rain mode",
+    "prepare": "Get prepared",
+    "report": "Report waterlogging",
+    "downloads": "Data & downloads",
+    "method": "Method & limits",
+    "language": "தமிழ்"
+  },
+  "disclaimer": {
+    "banner": "{appName} shows a flood SUSCEPTIBILITY ESTIMATE for awareness only. It is NOT a forecast, NOT an official hazard map, and NOT a safety certificate.",
+    "short": "Susceptibility estimate, not a forecast.",
+    "readMore": "What does this mean?"
+  },
+  "home": {
+    "title": "Chennai flood susceptibility map",
+    "subtitle": "Terrain, drainage, land cover, rainfall, and past flood evidence combined into one awareness map, with the reasons and the uncertainty always shown alongside the score.",
+    "exploreWards": "Explore wards",
+    "layers": "Layers",
+    "legendTitle": "Susceptibility",
+    "dataVintage": "Data vintage",
+    "emergencyLinkText": "Official alerts & emergency numbers",
+    "equityToggle": "Show exposure & vulnerability context",
+    "equityHide": "Hide exposure & vulnerability context"
+  },
+  "layers": {
+    "susceptibility": "Susceptibility (cells)",
+    "wards": "Ward boundaries",
+    "uncertainty": "Uncertainty / confidence",
+    "terrain": "Elevation & depressions",
+    "drainage": "Drainage & water bodies",
+    "landcover": "Built-up & land cover",
+    "floodEvents": "Past flood extents",
+    "citizenReports": "Citizen reports",
+    "equity": "Exposure & vulnerability",
+    "osmWater": "OpenStreetMap water (live data, where available)"
+  },
+  "rankBands": {
+    "0": "Very low",
+    "1": "Low",
+    "2": "Moderate",
+    "3": "High",
+    "4": "Very high"
+  },
+  "confidence": {
+    "0": "Low confidence",
+    "1": "Medium confidence",
+    "2": "High confidence",
+    "about": "Confidence combines how much the result changes with the choice of elevation model, index weights, and statistical model. Low confidence means these choices disagree with each other here."
+  },
+  "wardCard": {
+    "scoreBand": "Susceptibility band",
+    "confidence": "Confidence",
+    "population": "Estimated population",
+    "area": "Area",
+    "topReasons": "Top reasons",
+    "withinWard": "Variation within this ward",
+    "withinWardNote": "A single ward score hides street-level variation. These are the lowest, typical, and highest cell scores inside this ward.",
+    "evidence": "Evidence",
+    "unknown": "What's unknown",
+    "unknownText": "This estimate does not account for the exact condition of individual drains, recent desilting, or very local blockages, which can matter as much as terrain. Treat it as a starting point for asking questions, not a final answer.",
+    "methodLink": "How this score was calculated",
+    "shareImage": "Share as image",
+    "compareWith": "Compare with another ward",
+    "synthetic": "Demo data notice: this ward boundary and its score are built from a small synthetic/demo dataset for this prototype, not the official ward boundary or real measurements."
+  },
+  "compare": {
+    "title": "Compare two wards",
+    "pickFirst": "Pick the first ward",
+    "pickSecond": "Pick the second ward",
+    "noSelection": "Choose two wards above to compare them."
+  },
+  "rain": {
+    "title": "Rain mode",
+    "subtitle": "Current and forecast rainfall, from Open-Meteo (free, non-commercial use, attribution required). This is weather data, not a flood forecast.",
+    "attribution": "Weather data by Open-Meteo.com (CC BY 4.0). Non-commercial use.",
+    "payAttention": "Pay attention here",
+    "payAttentionNote": "These are the highest-susceptibility areas for the coming hours, shown because rainfall is elevated -- not a statement that they will or will not flood.",
+    "neverStateWillFlood": "We never state that a specific place will or will not flood.",
+    "officialAlerts": "Official alerts & emergency numbers",
+    "loading": "Loading rainfall forecast...",
+    "error": "Could not load the rainfall forecast right now. Please check the official alerts link below."
+  },
+  "emergency": {
+    "title": "Official alerts & emergency numbers",
+    "note": "Verify these yourself before an emergency -- numbers and portals can change. Sources and last-checked dates are listed next to each entry.",
+    "callToAction": "In an emergency, call these numbers directly. Do not wait for this app."
+  },
+  "prepare": {
+    "title": "Monsoon preparedness checklist",
+    "subtitle": "Based on publicly available official guidance. Sources and dates are listed with each section.",
+    "home": "Home",
+    "vehicle": "Vehicle",
+    "documents": "Documents",
+    "power": "Power",
+    "water": "Safe drinking water"
+  },
+  "report": {
+    "title": "Report waterlogging",
+    "subtitle": "Your report helps verify and improve this map. It is evidence, not an emergency alert -- for emergencies, call the numbers above.",
+    "location": "Location",
+    "locationNote": "Your exact location is never published -- it is generalized to a roughly 100 m area before anything is shown publicly.",
+    "depth": "Water depth",
+    "depthAnkle": "Ankle-deep",
+    "depthKnee": "Knee-deep",
+    "depthWaist": "Waist-deep or more",
+    "photo": "Photo (optional)",
+    "photoNote": "This prototype does not yet store or publish photos (no automated face/number-plate redaction is wired up yet). Please don't rely on this field -- describe what you see in the notes instead.",
+    "notes": "Notes (optional)",
+    "submit": "Submit report",
+    "success": "Thank you. Your report has been received and will be reviewed before it appears on the map.",
+    "privacyTitle": "Privacy",
+    "privacyText": "We collect the minimum needed: a generalized location, time, water depth, and an optional photo. No account or personal data is required. You can request deletion of your report at any time.",
+    "rateLimited": "Too many reports from this device recently. Please try again later.",
+    "invalid": "Please check the form -- something isn't valid yet."
+  },
+  "downloads": {
+    "title": "Data & downloads",
+    "subtitle": "Every derived layer, with its licence and methodology, free to download and reuse under the stated licence.",
+    "geojson": "Download GeoJSON",
+    "geopackage": "Download GeoPackage (.gpkg)",
+    "methodology": "Methodology (JSON)",
+    "evaluation": "Evaluation report (JSON)",
+    "dataDictionary": "Data dictionary",
+    "sources": "Sources & licences",
+    "api": "Developer API",
+    "apiNote": "All files under /data are plain static GeoJSON/JSON -- fetch them directly, no key required."
+  },
+  "method": {
+    "title": "Method & limits",
+    "whatThisIs": "What this map is",
+    "whatThisIsText": "A flood SUSCEPTIBILITY estimate: which places share terrain, drainage, and land-cover characteristics with places that have flooded before, combined with rainfall and citizen evidence. It is awareness information, not a prediction of what will happen.",
+    "whatThisIsNot": "What this map is not",
+    "whatThisIsNotList": [
+      "Not a flood forecast for any specific date or storm.",
+      "Not an official government hazard map.",
+      "Not a safety certificate for any property or route.",
+      "Not based on real-time sensors unless explicitly labelled real-time."
+    ],
+    "dataLayers": "Data layers",
+    "evaluationResults": "Evaluation results",
+    "knownLimitations": "Known limitations",
+    "limitationsList": [
+      "This build ships with synthetic demo data over a small area, not the full city or verified official datasets -- see the data dictionary for exactly which layers are real vs. synthetic in your deployment.",
+      "Global DEMs carry 1-2 m vertical error in built-up areas; see the DEM comparison for how much this changes the map.",
+      "Satellite flood maps under-detect flooding in dense built-up areas (layover/shadow); citizen reports partly compensate but are not a complete record.",
+      "Ward scores hide street-level variation -- always check the within-ward range.",
+      "This has not yet been checked against the official JICA flood hazard maps or validated with residents in this build -- see the README for the open evaluation task list."
+    ],
+    "ethics": "Ethics notes",
+    "ethicsText": "We show exposure and vulnerability separately and avoid stigmatizing language about neighbourhoods. Citizen report locations are generalized and photos are redacted. No personal data is collected by default."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong.",
+    "retry": "Retry",
+    "lastUpdated": "Last updated",
+    "source": "Source",
+    "licence": "Licence",
+    "close": "Close",
+    "allEvents": "All events"
+  }
+}

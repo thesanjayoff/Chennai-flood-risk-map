@@ -14,6 +14,7 @@ from pathlib import Path
 import numpy as np
 
 from neer_nokku import load_app_config, mci, ml, rollup, uncertainty
+from neer_nokku.aoi import AOI_BOUNDS_WGS84
 from neer_nokku.dem_compare import compare_dems, sample_reference_points, synthesize_candidate_dems
 from neer_nokku.features import compute_normalized_features
 from neer_nokku.paths import APP_PUBLIC_DATA_DIR, PROCESSED_DIR, RAW_DIR, SOURCES_PATH, ensure_dirs
@@ -174,6 +175,9 @@ def run_pipeline(out_dirs: list[Path] | None = None) -> dict:
         "sources": json.loads(SOURCES_PATH.read_text(encoding="utf-8")),
         "weights": {"expert_ahp": mci.EXPERT_AHP_WEIGHTS, "published_baseline": mci.PUBLISHED_BASELINE_WEIGHTS},
         "cell_size_m": grid.cell_size_m,
+        "aoi_bounds_wgs84": AOI_BOUNDS_WGS84,
+        "aoi_rows": grid.rows,
+        "aoi_cols": grid.cols,
         "rank_bands_en": mci.RANK_BAND_LABELS_EN,
         "rank_bands_ta": mci.RANK_BAND_LABELS_TA,
         "confidence_bands_en": uncertainty.CONFIDENCE_LABELS_EN,
